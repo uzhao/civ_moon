@@ -1,0 +1,227 @@
+{
+  "tech.knap": {
+    "tag": "真实",
+    "text": "已知最早的石器距今约 330 万年，出自肯尼亚，石料里就有玄武岩——和铺满月海的是同一类石头。",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920290/"
+  },
+  "tech.moss": {
+    "tag": "虚构",
+    "text": "晶苔是虚构的；真事是，苔藓孢子在国际空间站舱外待了 9 个月，八成以上仍活着、还能萌发。",
+    "source": "https://doi.org/10.1016/j.isci.2025.113827"
+  },
+  "tech.coldweld": {
+    "tag": "真实",
+    "text": "真空里没有空气来修补氧化膜，磨亮的金属一压就可能咬死；1991 年伽利略号的大天线没能完全张开，多半因此。",
+    "source": "https://ntrs.nasa.gov/citations/19940028813"
+  },
+  "tech.icecut": {
+    "tag": "推演",
+    "text": "不一定要用镐：NASA 资助过一个设想，把阳光反射到坑底烤冰，让冰直接升华成水汽，再用帐篷罩住、冷阱收集。",
+    "source": "https://www.nasa.gov/general/thermal-mining-of-ices-on-cold-solar-system-bodies/"
+  },
+  "tech.listen": {
+    "tag": "真实",
+    "text": "1969 年，阿波罗 12 号把用过的登月舱撞回月面，月震仪上的晃动过了约 7 分钟才最强，约 55 分钟才平息。",
+    "source": "https://an.rsl.wustl.edu/apollo/data/a12/stationLM/pse/docs/pse_psr.pdf"
+  },
+  "tech.mirror": {
+    "tag": "真实",
+    "text": "没有大气削弱，月面正对太阳处每平方米约得 1361 瓦；地球海平面上，大晴天最多也只有约 1000 瓦。",
+    "source": "https://en.wikipedia.org/wiki/Solar_irradiance"
+  },
+  "tech.sinter": {
+    "tag": "推演",
+    "text": "月壤几乎不导热，烧结成块却能蓄热；NASA 研究过让这种“热窖”白天晒热，好陪月球车熬过 354 小时的长夜。",
+    "source": "https://ntrs.nasa.gov/citations/20110008831"
+  },
+  "tech.gnomon": {
+    "tag": "真实",
+    "text": "阿波罗航天员真在月面立过日晷：杆子靠万向架自动竖直，看影子便知太阳高低和方向，还兼作照片里的比例尺。",
+    "source": "https://airandspace.si.edu/collection-objects/gnomon-lunar-apollo/nasm_A19750133000"
+  },
+  "tech.relay": {
+    "tag": "真实",
+    "text": "1894 年，美军用 20 厘米见方的镜子把信号送出 295 公里；月面无雾，只是月平线太近，站着只能望 2.4 公里。",
+    "source": "https://en.wikipedia.org/wiki/Heliograph"
+  },
+  "tech.fiber": {
+    "tag": "真实",
+    "text": "东华大学把嫦娥五号带回的 0.5 克月壤拉成约 3 米长、头发丝粗的连续纤维；2026 年 5 月，样品送上中国空间站。",
+    "source": "https://www.stdaily.com/web/gdxw/2026-05/13/content_515521.html"
+  },
+  "tech.airlock": {
+    "tag": "真实",
+    "text": "阿波罗登月舱没有气闸：每次出舱都得先把整个座舱的空气放光，舱里每样东西都得经得起真空。",
+    "source": "https://www.nasa.gov/wp-content/uploads/2023/03/apollo-lunar-lander-technical-brief-ochmo.pdf"
+  },
+  "tech.pyrolysis": {
+    "tag": "推演",
+    "text": "石头晒化了还是石头：研究估算，要在真空里烧到 1300～2100℃，让氧化物气化分解，再把蒸气急冷，才分得出氧。",
+    "source": "https://archive.org/details/DTIC_ADA443950"
+  },
+  "tech.flywheel": {
+    "tag": "推演",
+    "text": "地球上的高速储能飞轮要关进真空罩，才不被空气拖慢，每分钟能转两万到五万多圈；月面处处自带真空。",
+    "source": "https://en.wikipedia.org/wiki/Flywheel_energy_storage"
+  },
+  "tech.valve": {
+    "tag": "推演",
+    "text": "月夜气压约 3×10⁻¹⁰ 帕，只有抽得最干净的量产电子管的约 1/30；1990 年就有人提议在太空造无外壳的电子管。",
+    "source": "https://ntrs.nasa.gov/citations/19910012864"
+  },
+  "tech.deposit": {
+    "tag": "推演",
+    "text": "在地球上镀薄膜太阳能电池要先造真空室，月面却处处是真空；有研究设想派月球车直接在月面上镀电池。",
+    "source": "https://ntrs.nasa.gov/citations/20060024878"
+  },
+  "tech.alcable": {
+    "tag": "推演",
+    "text": "设想就地炼铝拉缆：月球高地的土里，铝占重量的 10%～18%，但都锁在斜长石中，得花大量能量才拆得出来。",
+    "source": "https://arxiv.org/abs/1410.6865"
+  },
+  "tech.rail": {
+    "tag": "推演",
+    "text": "2008 年，美国海军的轨道炮打出 2520 米/秒，快过月球逃逸速度 2380 米/秒：搬到月面，炮弹就能飞离月球。",
+    "source": "https://www.eurekalert.org/multimedia/544701"
+  },
+  "tech.thorium": {
+    "tag": "真实",
+    "text": "钍-232 要先吞一个中子、变成铀-233 才好裂变；2025 年，甘肃的 2 兆瓦实验堆宣布首次在熔盐堆里做到这一步。",
+    "source": "https://world-nuclear-news.org/articles/chinese-msr-achieves-conversion-of-thorium-uranium-fuel"
+  },
+  "tech.radio": {
+    "tag": "真实",
+    "text": "整个月球替背面挡住了地球的无线电噪声；早在 1971 年，国际电联大会就推动为射电天文保护这片“屏蔽区”。",
+    "source": "https://www.itu.int/hub/2022/05/moon-based-radio-astronomy-spectrum"
+  },
+  "tech.titanium": {
+    "tag": "真实",
+    "text": "阿波罗 11 号和 17 号采到的多是高钛玄武岩，二氧化钛超过 9%；在增强彩色照片里，正是钛铁矿让静海发蓝。",
+    "source": "https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter06.pdf"
+  },
+  "tech.supercable": {
+    "tag": "推演",
+    "text": "永夜坑表面约 20～90 K，钇钡铜氧 93 K 以下便没有电阻；NASA 设想过在坑里铺超导电缆，但出了坑就得靠制冷。",
+    "source": "https://ntrs.nasa.gov/citations/20260008451"
+  },
+  "tech.massdriver": {
+    "tag": "推演",
+    "text": "月球逃逸速度只有 2.38 公里/秒，约为地球的五分之一；1977 年，奥尼尔等人已造出质量投射器的小样机。",
+    "source": "https://en.wikipedia.org/wiki/Mass_Driver_1"
+  },
+  "tech.hull": {
+    "tag": "推演",
+    "text": "月面房子怕的不是压塌，而是撑破：舱内若保持地球气压，每平方米舱壁就要顶住约 10 吨向外的推力。",
+    "source": "https://www.structuremag.org/article/structural-challenges-for-space-architecture/"
+  },
+  "tech.helium3": {
+    "tag": "推演",
+    "text": "月壤里平均只有十亿分之四是氦-3，约 250 吨才含 1 克，钛铁矿多的地方也只高几倍；能靠它稳定发电的聚变堆至今没有。",
+    "source": "https://arxiv.org/abs/1410.6865"
+  },
+  "tech.conceal": {
+    "tag": "虚构",
+    "text": "纯属虚构，真要躲可难了：月球勘测轨道飞行器的相机，一个像素约半米，连阿波罗航天员踩出的小路都拍得到。",
+    "source": "https://svs.gsfc.nasa.gov/10818/"
+  },
+  "res.ice": {
+    "tag": "真实",
+    "text": "2009 年，LCROSS 任务故意撞进南极的卡比厄斯坑，据扬起的尘云估算，那里的土按重量含 5.6±2.9% 的水冰。",
+    "source": "https://doi.org/10.1126/science.1186986"
+  },
+  "res.moss": {
+    "tag": "虚构",
+    "text": "虚构生物；地球上有点像的是切尔诺贝利的黑色真菌：实验里受辐照后长得更快，或许能借黑色素利用辐射。",
+    "source": "https://doi.org/10.1371/journal.pone.0000457"
+  },
+  "res.bladder": {
+    "tag": "虚构",
+    "text": "虚构生物；地球上的墨角藻也长气囊，好浮向水面追光——月面无水可浮，故事里就让它替大家存气。",
+    "source": "https://www.sciencefocus.com/nature/what-gas-is-in-the-bladders-of-bladder-wrack"
+  },
+  "res.vent": {
+    "tag": "真实",
+    "text": "背面的康普顿-别利科维奇地下藏着约 50 公里宽的花岗岩体，热流约为高地平均的 20 倍；热泉与管虫则是虚构。",
+    "source": "https://doi.org/10.1038/s41586-023-06183-5"
+  },
+  "res.tube": {
+    "tag": "真实",
+    "text": "静海一处竖坑的阴影里，据推算始终约 17℃，坑外月面却白天约 127℃、夜里约零下 173℃；坑底可能通向熔岩管。",
+    "source": "https://www.nasa.gov/solar-system/moon/nasas-lro-finds-lunar-pits-harbor-comfortable-temperatures/"
+  },
+  "res.iron": {
+    "tag": "真实",
+    "text": "月壤约有 0.5% 是金属铁，一部分来自陨石；有假说认为，背面最强的那片磁异常是一颗小行星铁核的残骸。",
+    "source": "https://arxiv.org/abs/1410.6865"
+  },
+  "res.glass": {
+    "tag": "真实",
+    "text": "嫦娥五号带回的撞击玻璃珠里存着太阳风造出的水，全月估计最多可达 2700 亿吨；阿波罗 17 号的橙土则是火山玻璃。",
+    "source": "https://doi.org/10.1038/s41561-023-01159-6"
+  },
+  "res.ilmenite": {
+    "tag": "真实",
+    "text": "FeTiO₃，在高钛月海玄武岩里可占体积的 25% 以上；700～1000℃ 下用氢还原，能得到铁、二氧化钛和水。",
+    "source": "https://arxiv.org/abs/1410.6865"
+  },
+  "res.kreep": {
+    "tag": "真实",
+    "text": "名字取自钾（K）、稀土（REE）和磷（P），是月球岩浆洋最后凝固的残液；它富含钍，从轨道上测伽马射线就能找到。",
+    "source": "https://arxiv.org/abs/1410.6865"
+  },
+  "world.terminator": {
+    "tag": "真实",
+    "text": "月球赤道上，昼夜线每小时只走 15.4 公里，相当于地球上长跑好手的速度；越近两极越慢，纬度 60° 处只剩一半。",
+    "source": "https://www.astronomy.com/science/what-is-the-speed-of-the-moons-terminator/"
+  },
+  "world.day": {
+    "tag": "真实",
+    "text": "月球上从日出到下次日出要 29.53 个地球日，白天黑夜各约两周；这比它自转一圈还多两天，因为它正跟着地球绕太阳。",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/moonfact.html"
+  },
+  "world.earthshine": {
+    "tag": "真实",
+    "text": "从月面看，地球宽约 1.9°，差不多是我们眼中月亮的四倍宽；“满地球”比地球上看到的满月亮约 50 倍。",
+    "source": "https://en.wikipedia.org/wiki/Earth_phase"
+  },
+  "world.eclipse": {
+    "tag": "真实",
+    "text": "地球上的月食，在月球正面看就是日食：地球遮住太阳，边缘亮起一圈红光；相邻两次月食只会隔 1、5 或 6 个朔望月。",
+    "source": "https://eclipse.gsfc.nasa.gov/LEsaros/LEperiodicity.html"
+  },
+  "world.peak": {
+    "tag": "真实",
+    "text": "月球上没有真正的永昼：模拟显示，南极最好的山脊上，离地 2 米处约 92%、10 米处约 96% 的时间有太阳。",
+    "source": "https://elib.dlr.de/94240/"
+  },
+  "world.psr": {
+    "tag": "真实",
+    "text": "北极附近的埃尔米特坑底，2009 年测得只有约 26 K（零下 247℃），是当时探测器在太阳系里量到的最低温。",
+    "source": "https://en.wikipedia.org/wiki/Hermite_(crater)"
+  },
+  "world.deep": {
+    "tag": "真实",
+    "text": "月面昼夜差约 280 度，80 厘米深处却已感觉不到昼夜；阿波罗 15 号在 1.4 米深处测得常年约零下 20℃。",
+    "source": "https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter03.pdf"
+  },
+  "world.landing": {
+    "tag": "真实",
+    "text": "1969 年 7 月 20 日，阿波罗 11 号特意趁清晨落在 0.67°N、23.47°E，太阳高约 10.7°。",
+    "source": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_11a_Summary.htm"
+  },
+  "world.ring": {
+    "tag": "推演",
+    "text": "日本清水建设的“月环”设想：沿月球赤道铺一圈 1.1 万公里长的太阳能电池，用微波和激光把电送回地球。",
+    "source": "https://www.shimz.co.jp/en/topics/dream/content02/"
+  },
+  "world.silence": {
+    "tag": "真实",
+    "text": "月面没有能传声的空气，震动却在岩土里传得又远又清楚：阿姆斯特朗爬梯子，17 米外的月震仪都记了下来。",
+    "source": "https://www.lpi.usra.edu/publications/books/lunar_sourcebook/pdf/Chapter03.pdf"
+  },
+  "world.range": {
+    "tag": "真实",
+    "text": "月球重力约为地球的六分之一，同样出手就能飞出约六倍远；可谢泼德穿着宇航服打得最远的高尔夫，也只飞了约 37 米。",
+    "source": "https://www.astronomy.com/observing/alan-shepard-smacked-golf-balls-on-the-moon-and-now-we-know-where-they-landed/"
+  }
+}

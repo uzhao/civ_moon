@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sky="night">
+<head>
+<meta charset="utf-8">
+<title>日不落 月球文明</title>
+<meta name="claude:search" content="以真实月球为棋盘的文明类回合制策略游戏，中文界面。地形、高程、钛与钍的分布来自 NASA 月球勘测轨道飞行器和月球勘探者号的实测数据。昼夜线每回合向西移动，城市靠存下的阳光熬过黑夜；把光路绕月球连成一圈，太阳就永远不会落下。四个部族、二十五项科技、四种胜利。">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<canvas id="terrain"></canvas>
+<canvas id="overlay" tabindex="0" aria-label="月面地图"></canvas>
+<div id="hud" hidden>
+  <section id="sky" class="panel" aria-label="时间与光"><canvas id="dial" width="1" height="1"></canvas><div id="stats"></div></section>
+  <nav id="menu" aria-label="菜单"></nav>
+  <div id="toasts" aria-live="polite"></div>
+  <aside id="city" class="panel" aria-label="城市" hidden></aside>
+  <div id="dock">
+    <div id="left"><div id="hint" hidden></div><section id="tile" class="panel" hidden></section></div>
+    <section id="unit" class="panel" aria-label="队伍" hidden></section>
+    <div id="turn"></div>
+  </div>
+</div>
+<div id="screen" hidden></div>
+<div id="modal" hidden></div>
+<div id="tip" role="tooltip" hidden></div>
+<div id="boot">正在展开月面图……</div>
+<script>
+/*__JS__*/
+</script>
+</body>
+</html>
