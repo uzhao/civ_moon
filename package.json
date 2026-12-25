@@ -2,6 +2,7 @@
   "name": "civ-moon",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "《日不落》：以真实月球为棋盘、以昼夜线为主角的文明类策略游戏原型",
   "engines": {
