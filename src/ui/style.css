@@ -305,7 +305,9 @@ button.card p { margin-bottom: 0; color: var(--ink); }
 .board small { grid-column: 2 / -1; color: var(--dim); margin-top: -4px; }
 
 .techs { display: grid; grid-template-columns: 1fr 316px; min-height: 0; flex: 1; }
-.tree { overflow: auto; padding: 12px 6px 16px 14px; scrollbar-width: thin; }
+/* 科技树要横着划着看，又不能在最左边往右划时退回上一页：停在最左时只许往右翻，翻开了才两边都行 */
+.tree { overflow: auto; padding: 12px 6px 16px 14px; scrollbar-width: thin; touch-action: pan-right pan-y pinch-zoom; }
+.tree.away { touch-action: manipulation; }
 .eras { position: relative; display: grid; grid-template-columns: repeat(5, minmax(158px, 1fr)); min-width: 800px; }
 .eras > svg { position: absolute; left: 0; top: 46px; width: 100%; height: calc(100% - 46px); pointer-events: none; }
 .eras > svg path { fill: none; stroke: var(--line); stroke-width: 2; vector-effect: non-scaling-stroke; }

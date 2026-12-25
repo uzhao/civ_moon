@@ -1204,7 +1204,11 @@ export class App {
       if (told) setTimeout(() => { told = false; }, 400);
     }, { capture: true });
     // 按着按着变成了滚动：说明跟不上那一行，收起来
-    document.addEventListener('scroll', () => this.hideTip(), { capture: true, passive: true });
+    document.addEventListener('scroll', (e) => {
+      this.hideTip();
+      // 横着翻开了没有，样式要用，见 .tree。窗口重画时会照原处滚回去，也走这里
+      if (e.target instanceof Element && e.target.matches('.tree')) e.target.classList.toggle('away', e.target.scrollLeft > 0);
+    }, { capture: true, passive: true });
     // 链接和改名的输入框照旧弹系统菜单，好打开新页、粘贴
     document.addEventListener('contextmenu', (e) => { if (finger && !(e.target as Element).closest('a, input')) e.preventDefault(); });
     document.addEventListener('click', (e) => {

@@ -115,12 +115,29 @@ describe('手上的动作', { concurrency: 3 }, () => {
       for (const [what, arg, panel] of [['', '', '#screen'], ['new-game', '', '#sky'], ['open', 'menu', '#modal .sheet'], ['open', 'tech', '#modal .tree'], ['close-modal', '', '#unit'], ['found', '', '#city']] as const) {
         await game.evaluate(([what, arg]) => (window as any).__app.command(what, arg), [what, arg] as const);
         const box = (await game.locator(panel).boundingBox())!;
-        const [x, y] = [box.x + 12, box.y + Math.min(box.height, height - box.y) / 2];
-        await send('touchStart', [{ x, y }]);
-        for (let d = 50; d <= 300; d += 50) await send('touchMove', [{ x: x + d, y }]);
-        await send('touchEnd', []);
-        await page.waitForTimeout(500);
-        assert.equal(left, '', `A swipe across ${panel} took the browser back`);
+        const y = box.y + Math.min(box.height, height - box.y) / 2;
+        const swipe = async (from: number, by: number): Promise<void> => {
+          await send('touchStart', [{ x: from, y }]);
+          for (let d = 1; d <= 6; d++) await send('touchMove', [{ x: from + (by * d) / 6, y }]);
+          await send('touchEnd', []);
+          await page.waitForTimeout(500);
+          assert.equal(left, '', `A swipe across ${panel} took the browser back`);
+        };
+        const [near, far] = [box.x + 12, box.x + Math.min(box.width, width) - 20];
+        // 划一下没事不算数：在框里，常常是接着的第二下才退回去
+        await swipe(near, 300);
+        await swipe(near, 300);
+        if (panel !== '#modal .tree') continue;
+        // 科技树比手机宽，本来就要横着划着看：往右翻得动，翻得回来，翻到头再划也不退回
+        const [at, room] = [() => game.locator(panel).evaluate((e) => e.scrollLeft), await game.locator(panel).evaluate((e) => e.scrollWidth - e.clientWidth)];
+        await swipe(far, -300);
+        assert.equal(await at() > 0, room > 0, `Swiping left moved the tree to ${await at()} of ${room}`);
+        // 点开一项，窗口重画，树还停在原处，也还翻得动
+        await game.evaluate(() => { const a = (window as any).__app; a.command('tech-focus', (document.querySelectorAll('#modal .tech')[7] as HTMLElement).dataset.arg); });
+        for (let i = 0; i < 4 && await at() > 0; i++) await swipe(near, 300);
+        assert.equal(await at(), 0, 'The tree does not swipe back to its left edge');
+        await swipe(near, 300);
+        await swipe(near, 300);
       }
       await page.context().close();
     }))));
