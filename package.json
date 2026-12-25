@@ -12,7 +12,7 @@
     "data": "node tools/build-moon.ts",
     "check": "tsc --noEmit",
     "test": "node --test 'test/*.test.ts'",
-    "test:ui": "node --test 'test/ui/*.test.ts'",
+    "test:ui": "node --test --test-concurrency=8 'test/ui/*.test.ts'",
     "balance": "node test/players.ts",
     "build": "node tools/build.ts",
     "build:toy": "node tools/build.ts --toy",

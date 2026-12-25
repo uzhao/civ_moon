@@ -4,7 +4,7 @@
  * 规则和文字由 test/*.test.ts 管，那里不开浏览器，所以管不到“点下去的是不是这一格”“卡片有没有盖住按钮”。
  * 这一套专管这些。页面是现构建的调试版，局面也是现做的，改了代码直接跑就行：
  *
- *   pnpm test:ui                                                  全部跑一遍
+ *   pnpm test:ui                                                  全部跑一遍，同时最多跑八篇：不限的话会开出两百来个 Chrome 进程，吃掉十几 GB 内存，也快不了几秒
  *   node --test test/ui/touch.test.ts                             只跑一篇
  *   node --test --test-name-pattern=看一眼 test/ui/touch.test.ts   只跑名字对得上的
  *   UI_PAGE=/绝对路径/debug.html node --test test/ui/…             换一个版本的调试页，看旧版有没有同样的毛病
