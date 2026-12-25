@@ -27,6 +27,8 @@ pnpm build      # 生成 dist/index.html，单个文件，双击即可打开
 
 桌面版 Chrome 与 Firefox 都试过；Safari 没试过，按用到的接口推算要 16.4 以上。进度每回合自动存在浏览器里。
 
+`pnpm build:toy` 从同一份源码另打一包给 B 站的 Toy，放在 dist/toy/，上传整个文件夹。玩法和存档都一样，只按那边的规矩改了三处：贴图、脚本、样式拆成单独的文件；不连网上的字体，用系统自带的；「出处」不是链接，只写网站名。这一包要放到网站上才能玩，双击打不开。
+
 ## 界面上什么是什么
 
 ![第 52 回合的地图，标了 1 到 13 号](docs/images/map.webp)
@@ -150,16 +152,16 @@ pnpm build      # 生成 dist/index.html，单个文件，双击即可打开
 | --- | --- |
 | [src/](src/) | 游戏本身，下面细说 |
 | [data/](data/) | 手写的真实地点清单 [sites.json](data/sites.json)，和每条科学注记的文字与出处 [facts.json](data/facts.json)。格式见 [data/README.md](data/README.md) |
-| [tools/](tools/) | 两个脚本：[build-moon.ts](tools/build-moon.ts) 把科学数据变成地图和贴图，[build.ts](tools/build.ts) 把游戏打包成一个网页 |
+| [tools/](tools/) | 两个脚本：[build-moon.ts](tools/build-moon.ts) 把科学数据变成地图和贴图，[build.ts](tools/build.ts) 把游戏打包成一个网页，或者给 B 站 Toy 的一包文件 |
 | [test/](test/) | 测试、电脑互搏和脚本代打；[test/ui/](test/ui/) 会开浏览器去点 |
 | [docs/](docs/) | [设计说明](docs/design.md)和本页的图 |
-| dist/ | `pnpm build` 的产物，不在仓库里 |
+| dist/ | `pnpm build` 的产物，`pnpm build:toy` 的在 dist/toy/，都不在仓库里 |
 
 这些东西是这样接起来的：
 
 ```text
 做地图   NASA 原始数据 + data/sites.json ─ tools/build-moon.ts → src/data/moon.json + src/assets/
-打包     src/ + data/facts.json ─ tools/build.ts → dist/index.html
+打包     src/ + data/facts.json ─ tools/build.ts → dist/index.html，加 --toy → dist/toy/
 玩       点按 → src/app.ts → 引擎的 act() 和 endTurn() → 新局面 → src/render/ 画地图，src/ui/ 画界面
 电脑     src/ai/brain.ts → 同一个 act()，规则对它没有例外
 ```

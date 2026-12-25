@@ -264,8 +264,9 @@ export function codexHtml(s: GameState | null, tab: string): string {
     const got = s && s.human >= 0 ? s.civs[s.human]!.landmarks : MOON.landmarks.map((l) => l.id);
     const list = MOON.landmarks.filter((l) => got.includes(l.id));
     body = `<p class="dim">${s && s.human >= 0 ? `见过 ${list.length}/${MOON.landmarks.length}` : `共 ${list.length}`} 处。都是真实的地方，坐标也是真的</p><ul class="lands">${list.map((l) => {
-      const card = `<b>${esc(l.zh)}</b><small>${esc(l.en)}</small><span>${esc(l.fact)}</span>`;
-      return `<li>${s ? `<button type="button" data-cmd="fly" data-arg="${l.tile}">${card}</button>` : `<div>${card}</div>`}${source(l.source)}</li>`;
+      // 链接放在卡片右上角。Toy 里不是链接，而且网站名长，放那儿会压住地名，就接在正文后面
+      const card = `<b>${esc(l.zh)}</b><small>${esc(l.en)}</small><span>${(globalThis.TOY && esc(l.fact) + source(l.source)) ?? esc(l.fact)}</span>`;
+      return `<li>${s ? `<button type="button" data-cmd="fly" data-arg="${l.tile}">${card}</button>` : `<div>${card}</div>`}${(globalThis.TOY && '') ?? source(l.source)}</li>`;
     }).join('')}</ul>`;
   } else if (tab === 'true') {
     body = (['真实', '推演', '虚构'] as const).map((tag, i) => {

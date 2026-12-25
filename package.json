@@ -15,6 +15,7 @@
     "test:ui": "node --test 'test/ui/*.test.ts'",
     "balance": "node test/players.ts",
     "build": "node tools/build.ts",
+    "build:toy": "node tools/build.ts --toy",
     "dev": "node tools/build.ts --serve"
   },
   "devDependencies": {

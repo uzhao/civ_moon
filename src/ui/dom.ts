@@ -11,7 +11,8 @@ const ESC: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"
 export const esc = (s: string | number): string => String(s).replace(/[&<>"']/g, (c) => ESC[c]!);
 /** 嵌在别的页面里时，外链由外层接管，加了 target 反而打不开；单独打开时另开一页，免得离开这局 */
 const TARGET = globalThis.top === globalThis.self ? ' target="_blank"' : '';
-export const source = (url: string | null | undefined): string => (url ? ` <a href="${esc(url)}"${TARGET} rel="noopener noreferrer">出处</a>` : '');
+/** Toy 不许有带人离开的链接，那一包里只写出处在哪个网站，指着能看到完整地址 */
+export const source = (url: string | null | undefined): string => (url ? (globalThis.TOY && ' <small data-tip="' + esc(url) + '">出处&nbsp;' + esc(url.split('/')[0]!) + '</small>') ?? ` <a href="${esc(url)}"${TARGET} rel="noopener noreferrer">出处</a>` : '');
 
 const written = new WeakMap<Element, string>();
 
